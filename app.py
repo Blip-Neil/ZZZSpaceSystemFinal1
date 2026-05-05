@@ -50,7 +50,7 @@ def get_user_plan(user_id=None):
 
     plan = user['plan'] or 'standard'
     if user['redeem_unlocks_all'] == 0:
-        plan = 'enterprise'
+        plan = 'standard'
 
     session['user_plan'] = plan
     return plan
